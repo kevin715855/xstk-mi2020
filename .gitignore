@@ -1,0 +1,13 @@
+# Tài liệu gốc của giảng viên: chỉ giữ trên máy
+*.pdf
+*.zip
+source/
+
+# Cấu hình và sổ ghi cục bộ của công cụ soạn
+.claude/
+.superpowers/
+
+# Python
+__pycache__/
+*.pyc
+.impeccable/
